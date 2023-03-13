@@ -1,0 +1,1 @@
+[lv_documentation](https://github.com/etfovac/lv_plot_persistence) is maintained by [etfovac](https://github.com/etfovac).
